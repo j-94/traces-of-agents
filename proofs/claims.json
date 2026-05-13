@@ -1,0 +1,77 @@
+{
+  "schema": "traces-of-agents.claims.v0",
+  "generated_from": "local recovered control state and cited local artifacts",
+  "claims": [
+    {
+      "id": "claim.trace_packet_model",
+      "claim": "Agent traces can be represented as compact state-transition packets: intent, state, delta, control, gate, evidence, receipt, and boundary.",
+      "status": "documented_local_contract",
+      "evidence": [
+        {
+          "label": "control language root law",
+          "handle": "/Users/jobs/Desktop/growing-api-core/docs/CONTROL_LANGUAGE.md",
+          "notes": "Defines S + Delta + C -> S' and the canonical control.transition.v0 packet."
+        }
+      ],
+      "boundary": "This is an operating contract, not proof of mechanical enforcement or production autonomy.",
+      "public_use": "Use as the conceptual diagram for the blog and talk."
+    },
+    {
+      "id": "claim.local_control_speed",
+      "claim": "The local control layer measured millisecond-scale hops for BVT, hologram, answer-card, and patch-card endpoints.",
+      "status": "local_receipt_metric",
+      "evidence": [
+        {
+          "label": "growing-api-core local speed table",
+          "handle": "/Users/jobs/Desktop/growing-api-core/README.md",
+          "notes": "Records mean/p50/p95 local hop timings, including answer-card and patch-card endpoints."
+        }
+      ],
+      "boundary": "This measures local control compilation latency, not end-to-end model reasoning speed or final task correctness.",
+      "public_use": "Use as the 'local control is cheap; provider calls dominate' proof point."
+    },
+    {
+      "id": "claim.patch_card_planning",
+      "claim": "Patch-card generation reached about 0.0027s p50 on three seeded bounded programming tasks, with file targeting, rollback, and claim calibration present.",
+      "status": "seeded_local_trial",
+      "evidence": [
+        {
+          "label": "program-bench patch-card trial",
+          "handle": "/Users/jobs/Desktop/growing-api-core/README.md",
+          "notes": "Reports p50/p95, patch_card_win_rate, and plan-quality dimensions for three seeded tasks."
+        }
+      ],
+      "boundary": "This is time to bounded patch plan, not time to correct code. It is not SWE-bench proof.",
+      "public_use": "Use carefully as a planning-speed result, not a code-correctness result."
+    },
+    {
+      "id": "claim.memory_router",
+      "claim": "A recovered prior memo framed the strongest idea as a memory router that earns intelligence by compression and reuse, not by throwing more text at the model.",
+      "status": "recovered_history_summary",
+      "evidence": [
+        {
+          "label": "status report codex history memo",
+          "handle": "/Users/jobs/Desktop/data_prep_stage/status_report_codex_history.md",
+          "notes": "Contains the recovered one-liner and table linking typed memory, evidence, and product value."
+        }
+      ],
+      "boundary": "This is a synthesis of prior work, not an external benchmark result.",
+      "public_use": "Use as a plain-language thesis for trace-based memory."
+    },
+    {
+      "id": "claim.product_narrative",
+      "claim": "The product narrative frames the system as a way to make thought inspectable, steerable, and testable through conversational meta-DSL and gated state transitions.",
+      "status": "documented_product_narrative",
+      "evidence": [
+        {
+          "label": "product narrative",
+          "handle": "/Users/jobs/Desktop/growing-api-core/docs/PRODUCT_NARRATIVE.md",
+          "notes": "Defines the public framing and separates cognitive-map novelty from task-performance claims."
+        }
+      ],
+      "boundary": "The narrative is not proof that the full product UI or L9 cognitive co-evolution is implemented.",
+      "public_use": "Use as the framing layer for the blog and talk."
+    }
+  ]
+}
+

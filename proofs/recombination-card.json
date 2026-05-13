@@ -1,0 +1,43 @@
+{
+  "schema": "traces-of-agents.recombination_card.v0",
+  "intent": "turn recovered agent trace work into a public blog/talk/repo artifact",
+  "state": {
+    "summary": "Local evidence supports a bounded story about trace packets, gated receipts, memory compression, and fast patch/answer planning.",
+    "evidence_handles": [
+      "/Users/jobs/Desktop/growing-api-core/docs/CONTROL_LANGUAGE.md",
+      "/Users/jobs/Desktop/growing-api-core/README.md",
+      "/Users/jobs/Desktop/growing-api-core/docs/PRODUCT_NARRATIVE.md",
+      "/Users/jobs/Desktop/data_prep_stage/status_report_codex_history.md"
+    ]
+  },
+  "delta": {
+    "kind": "public_artifact",
+    "target": "GitHub repo with proof packets and blog/talk spine",
+    "expected_effects": [
+      "readers understand trace packets",
+      "claims remain bounded",
+      "future blog or talk can be generated from proof cards"
+    ]
+  },
+  "control": {
+    "route": "in-memory proof card -> repo artifact",
+    "claim_boundary": "Public synthesis of local proof handles; not production autonomy or SWE correctness.",
+    "success_criteria": [
+      "each claim has evidence",
+      "each claim has boundary",
+      "validator passes",
+      "repo is publishable without private raw transcripts"
+    ],
+    "rollback": "delete local repo or archive GitHub repo"
+  },
+  "gate": {
+    "decision": "admit",
+    "reason": "The artifact is a bounded synthesis and does not require materializing private raw traces.",
+    "required_receipts": [
+      "git commit",
+      "GitHub remote URL",
+      "validator output"
+    ]
+  }
+}
+
